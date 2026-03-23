@@ -1,37 +1,21 @@
-# Customer Sentiment Analysis System
+# Customer Sentiment Analysis
 
-This project is a Machine Learning-based web application that classifies customer reviews as positive or negative using NLP techniques.
+This project predicts whether a customer review is positive or negative using Machine Learning.
 
 ## Features
 
-* Text preprocessing using Python
+* Text preprocessing
 * TF-IDF vectorization
-* Logistic Regression model
-* Real-time prediction using Streamlit UI
+* Naive Bayes model
+* Real-time prediction
 
-## Technologies Used
+## Technologies
 
 * Python
 * Pandas
 * Scikit-learn
-* Streamlit
 
-## How to Run
+## Run
 
-1. Install dependencies:
-   pip install -r requirements.txt
-
-2. Train model:
-   python model.py
-
-3. Run web app:
-   python -m streamlit run app.py
-
-## Example
-
-Input: "Very bad product"
-Output: Negative
-
-## Use Case
-
-This project helps businesses analyze customer feedback and improve decision-making.
+python model.py
+python predict.py
